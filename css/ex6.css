@@ -6,17 +6,17 @@ html {
 }
 
 :root{
-    --white:rgba(255, 255, 255, 1);
-    --white_alpha:rgba(255, 255, 255, 0.3);
-    --themecolor:rgba(254, 250, 224, 1);
-    
-    --textcolor:rgba(188, 108, 37, 1);
-    --textcolor_l:rgba(188, 108, 37, .3);
-    --textcolor_d:rgba(60, 42, 28, 1);
-    --textcolor_h:rgba(240, 180, 40, 1);
-    --textshadow:rgba(60, 42, 28, 0.5);
+    --white: rgba(255, 255, 255, 1);
+    --white_alpha: rgba(255, 255, 255, 0.3);
+    --themecolor: rgba(255, 252, 242, 1);       /* 奶油白底 */
 
-    --swiper-theme-color:rgba(188, 108, 37, 1);
+    --textcolor: rgba(217, 130, 43, 1);         /* 焦糖橘 */
+    --textcolor_l: rgba(217, 130, 43, .3);
+    --textcolor_d: rgba(65, 92, 68, 1);         /* 鼠尾草深綠 */
+    --textcolor_h: rgba(245, 194, 66, 1);       /* hover 陽光黃 */
+    --textshadow: rgba(65, 92, 68, 0.45);
+
+    --swiper-theme-color: rgba(217, 130, 43, 1);
 }
 
 body{
@@ -59,7 +59,7 @@ header{
 
 .logo img{
     width: 8%;
-    padding:10px;
+    padding:0px;
 }
 
 /*nav*/
@@ -85,7 +85,7 @@ nav a{
 /*swiper*/
 .swiper{
     width: 100%;
-    height: 60vh;
+    height: 90vh;
 }
 
 .swiper-slide{
@@ -288,7 +288,8 @@ body{
 }
 
 .menu svg{
-    stroke: rgba(60, 42, 28, 1);
+    fill:rgba(65, 92, 68, 1);
+    
 }
 
 /*nav*/
@@ -303,6 +304,14 @@ nav a{
 /*swiper*/
 .swiper{
     height: 60vh;
+}
+
+.slideVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.15); /* 放大 1.25 倍把上下黑邊推出框外 */
+    transform-origin: center center;
 }
 
 .swiper-slide h1{
