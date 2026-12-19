@@ -1,7 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Moirai+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Chiron+GoRound+TC:wght@200..900&family=Luckiest+Guy&family=Noto+Sans+TC:wght@100..900&family=Staatliches&display=swap');
 
 /* 讓跳轉帶有滑順的滾動動畫，而不是瞬間閃過去 */
 html {
@@ -29,7 +26,7 @@ body{
     color:var(--textcolor);
     background: var(--themecolor);
     font-family: "Montserrat", "Noto Sans TC", sans-serif;
-	/*font-family: "Montserrat", "Noto Serif TC", sans-serif;*/
+	font-family: "Bebas Neue", "Noto Sans Traditional", sans-serif;
 }
 
 ::selection{
@@ -141,7 +138,7 @@ section{
 section h1{
     flex:1;
     text-align: center;
-    font-family: "Moirai One", system-ui;
+    font-family: "Bebas Neue", system-ui;
 }
 
 /*aside*/
@@ -157,6 +154,7 @@ aside .list{
     justify-content: center;
     align-items: center;
     border-top: solid 5px var(--themecolor);
+    font-weight: 700; 
 }
 
 .list:hover{
