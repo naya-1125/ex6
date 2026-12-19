@@ -247,7 +247,7 @@ article{
 
 .totopbt a:hover{
     background:var(--themecolor_dark);
-    color:var(--white);
+    color:rgba(65, 92, 68, 1);;
 }
 
 /*footer*/
